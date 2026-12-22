@@ -1,5 +1,5 @@
 function greet(name) {
-  return `Hello, ${name}!`;
+  return `Hi, ${name}!`;
 }
 
 // Browser mein page par greeting dikhana
